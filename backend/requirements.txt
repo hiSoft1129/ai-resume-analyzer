@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+openai
+pypdf
+langchain-text-splitters
+sqlalchemy
+pgvector
+psycopg2-binary
